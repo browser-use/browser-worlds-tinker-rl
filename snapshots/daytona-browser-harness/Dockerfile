@@ -1,4 +1,4 @@
-FROM daytonaio/sandbox:0.8.0
+FROM daytonaio/sandbox:0.11.0
 
 USER root
 RUN apt-get update \
