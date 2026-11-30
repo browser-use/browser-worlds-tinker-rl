@@ -17,3 +17,19 @@ updates:
       python-security:
         applies-to: security-updates
         patterns: ["*"]
+  - package-ecosystem: docker
+    directory: /snapshots/daytona-browser-harness
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 5
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      docker-minor-patch:
+        applies-to: version-updates
+        update-types: [minor, patch]
+      docker-security:
+        applies-to: security-updates
+        patterns: ["*"]
